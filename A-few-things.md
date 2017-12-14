@@ -19,4 +19,4 @@ Here's two images of a third Pull Request where I merged some new changes to 9 f
 
 Section of page with description and title | Comments on the page including reference to my plan to add the small HTML5 game from my webpages
 --- | ---
-![screenshot_2017-11-24-21-24-10_kindlephoto-123758911](https://user-images.githubusercontent.com/13541254/33224397-fd75b494-d160-11e7-8f58-82329d8a097d.jpg) | ![screenshot_2017-11-24-21-35-12_kindlephoto-124366382](https://user-images.githubusercontent.com/13541254/33224401-058a1058-d161-11e7-8f1c-19ca9aae9215.png)
+![screenshot_2017-12-14-20-11-23_kindlephoto-26874139](https://user-images.githubusercontent.com/13541254/34012328-3efce680-e10b-11e7-973c-a5d25d163bdb.png) | ![screenshot_2017-11-24-21-35-12_kindlephoto-124366382](https://user-images.githubusercontent.com/13541254/33224401-058a1058-d161-11e7-8f1c-19ca9aae9215.png)
