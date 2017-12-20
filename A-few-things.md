@@ -25,8 +25,7 @@ Section of page with description and title | Comments on the page including one 
 ![screenshot_2017-12-14-20-11-23_kindlephoto-26874139](https://user-images.githubusercontent.com/13541254/34012328-3efce680-e10b-11e7-973c-a5d25d163bdb.png) | ![screenshot_2017-11-24-21-35-12_kindlephoto-124366382](https://user-images.githubusercontent.com/13541254/33224401-058a1058-d161-11e7-8f1c-19ca9aae9215.png)
 
 I created two good pull requests on this repository to sort out some problems and get things done:  
-• "[*14 files edited for nav-bar file, rename of hydredu to "edu" and "includehtml.js" created*"](https://github.com/user-e/magnogen.github.io-code-edits/pull/12)",  
+• "[*14 files edited for nav-bar file, rename of hydredu to "edu" and "includehtml.js" created*](https://github.com/user-e/magnogen.github.io-code-edits/pull/12) ",  
 which fixed code for the nav-bar and some other things like using relative URLs.  
-• "[*Sort out problems and get tasks done*](https://github.com/user-e/magnogen.github.io-code-edits/pull/13)",
-where some pages  
-were given a better appearance and other things changed.
+• "[*Sort out problems and get tasks done*](https://github.com/user-e/magnogen.github.io-code-edits/pull/13)",  
+where some pages were given a better appearance and other things changed.
